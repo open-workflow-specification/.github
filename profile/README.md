@@ -20,8 +20,8 @@ We thrive on community contributions and are always eager to welcome new members
 
 Connect with us on:
 - [GitHub Discussions](https://github.com/open-workflow-specification/specification/discussions)
-- [Slack](https://slack.cncf.io/) - Channel #open-workflow-sdk
+- [Slack](https://slack.cncf.io/) - Channel #open-workflow and #open-workflow-sdk
 - [X/Twitter](https://x.com/CNCFWorkflow)
-- [LinkedIn](https://www.linkedin.com/company/serverless-workflow)
+- [LinkedIn](https://www.linkedin.com/company/open-workflow)
 
 Explore our documentation, participate in discussions, and contribute to building a vendor-neutral workflow ecosystem. We look forward to collaborating with you!
